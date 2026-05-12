@@ -1,0 +1,1 @@
+{"day": 1, "date": "2026-05-12", "name": "ASCII Weather Art", "type": "CLI", "stack": ["python"], "description": "A terminal weather dashboard that renders current conditions and 5-day forecast using ASCII art, box-drawing characters, and ANSI colors \u2014 all from Open-Meteo's free no-auth API.", "dir": "day001-2026-05-12-ascii-weather-art", "success": true}
