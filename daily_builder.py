@@ -109,6 +109,7 @@ def ensure_git_repo() -> bool:
     git_dir = BASE_DIR / ".git"
     if not git_dir.exists():
         run(["git", "init", "-b", "main"], cwd=BASE_DIR)
+        run(["gh", "auth", "setup-git"], cwd=BASE_DIR)
         run(["git", "remote", "add", "origin",
              f"https://github.com/{GITHUB_REPO}.git"], cwd=BASE_DIR)
         print("  git: initialized repo")
